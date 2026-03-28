@@ -19,7 +19,7 @@ services:
     networks:
       - my_network
     volumes:
-      - postgres-data:/var/lib/postgresql/data
+      - postgres-data:/var/lib/postgresql
 networks:
   my_network:
     driver: bridge
